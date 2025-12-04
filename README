@@ -1,0 +1,22 @@
+How to run the code
+Ensure you have Java 17 (or any Java 8+ JDK) installed and javac / java available on your PATH.
+
+Clone this repository and change into the project directory:
+
+git clone https://github.com/yoanexposito/esep-data-processing.git
+
+cd esep-data-processing
+
+Compile the source files:
+
+javac -d out ./InMemoryDB.java ./InMemoryDBImpl.java ./Main.java
+
+Run the program from the out directory:
+
+cd out
+
+and compile:
+
+java Main
+
+To turn this into an official assignment, the handout could spell out exactly what should happen on every edge case. For example, calling begin_transaction twice, or getting a key that was written and rolled back. It would also help to require a specific testing framework and provide a starter test file so everyone is graded with the same automated tests instead of only manual inspection. Finally, the assignment could add one or two extra methods, like delete(key) or basic nested transactions, and give a clearer rubric that splits points between correctness, tests, and code clarity.
